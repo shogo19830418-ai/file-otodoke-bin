@@ -27,7 +27,7 @@ section{margin-top:37px}.section-title{font-size:25px;letter-spacing:-.025em;lin
 <h1>大切なファイルを、<span>お届けします。</span></h1>
 <p class="lead">写真や動画、書類を登録した端末へ。かわいいインコの郵便屋さんと、ファイルをやりとりしよう。</p>
 <div class="download" aria-labelledby="release-title">
-<div class="release-top"><span id="status" class="status" role="status">配布状況を確認中</span><span class="version" id="version">v0.2.11-stage</span></div>
+<div class="release-top"><span id="status" class="status" role="status">配布状況を確認中</span><span class="version" id="version">v0.2.12-stage</span></div>
 <p id="release-title" class="release-name">Android 検証版</p>
 <button id="pending" class="button" disabled>APKの公開を確認中…</button>
 <a id="download" class="button" hidden>APKをダウンロード</a>
@@ -68,7 +68,7 @@ section{margin-top:37px}.section-title{font-size:25px;letter-spacing:-.025em;lin
 'use strict';
 (() => {
 const repo='shogo19830418-ai/file-otodoke-bin';
-const tag='v0.2.11-stage';
+const tag='v0.2.12-stage';
 const assetName='app-debug.apk';
 const status=document.getElementById('status'), pending=document.getElementById('pending'), download=document.getElementById('download'), metadata=document.getElementById('metadata');
 function unavailable(label,message){status.textContent=label;pending.textContent=message;pending.hidden=false;download.hidden=true;download.removeAttribute('href');}
